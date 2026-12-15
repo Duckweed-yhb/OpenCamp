@@ -1,0 +1,14 @@
+# 课程方与训练营的原始素材：本地保留，不进版本库（路径见各期 README 的「素材位置」）
+/Learning-AI-Camp-2026/
+/OS-Camp-2026/
+
+# 移除嵌套仓时留下的历史备份，仅本地留存
+/_backup/
+
+# 通用
+__pycache__/
+*.pyc
+.venv/
+.env
+.DS_Store
+Thumbs.db
